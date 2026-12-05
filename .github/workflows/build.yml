@@ -14,7 +14,7 @@ jobs:
       
     runs-on: ubuntu-latest
     steps:
-          - name: Configurar tiempo de espera
+      - name: Configurar tiempo de espera
         run: |
           echo "GRADLE_OPTS=-Dorg.gradle.internal.http.connectionTimeout=120000 -Dorg.gradle.internal.http.socketTimeout=120000" >> $GITHUB_ENV
       - name: Descargar proyecto
